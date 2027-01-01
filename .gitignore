@@ -1,0 +1,12 @@
+# Competition data: the rules do not allow redistributing it. Download it from Kaggle into data/raw/.
+data/
+
+# Secrets
+.env
+.env.*
+kaggle.json
+
+# Build output and caches
+*.zip
+__pycache__/
+.ipynb_checkpoints/
